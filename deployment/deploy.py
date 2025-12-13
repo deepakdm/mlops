@@ -1,7 +1,7 @@
 from huggingface_hub import HfApi, create_repo
 import os
 
-HF_TOKEN = os.environ.get('HF_TOKEN', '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')
+HF_TOKEN = os.environ.get('HF_TOKEN', 'hf_key')
 HF_USERNAME = 'deepakdm411'
 SPACE_NAME = f"{HF_USERNAME}/wellness-tourism-predictor"
 
