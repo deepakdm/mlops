@@ -1,0 +1,108 @@
+[
+    {
+        "timestamp": "2025-12-14 00:49:03",
+        "model_name": "Decision Tree",
+        "parameters": {
+            "criterion": "gini",
+            "max_depth": 15,
+            "min_samples_split": 5
+        },
+        "metrics": {
+            "train_accuracy": 0.984251968503937,
+            "test_accuracy": 0.8837772397094431,
+            "precision": 0.7480314960629921,
+            "recall": 0.5974842767295597,
+            "f1_score": 0.6643356643356644,
+            "roc_auc": 0.8377886528433897
+        },
+        "training_time": 2.093078
+    },
+    {
+        "timestamp": "2025-12-14 00:50:21",
+        "model_name": "Random Forest",
+        "parameters": {
+            "max_depth": 20,
+            "min_samples_split": 2,
+            "n_estimators": 200
+        },
+        "metrics": {
+            "train_accuracy": 1.0,
+            "test_accuracy": 0.9188861985472155,
+            "precision": 0.9339622641509434,
+            "recall": 0.6226415094339622,
+            "f1_score": 0.7471698113207547,
+            "roc_auc": 0.9736499674690957
+        },
+        "training_time": 1.642035
+    },
+    {
+        "timestamp": "2025-12-14 00:50:25",
+        "model_name": "AdaBoost",
+        "parameters": {
+            "learning_rate": 0.5,
+            "n_estimators": 100
+        },
+        "metrics": {
+            "train_accuracy": 0.8482737734706238,
+            "test_accuracy": 0.837772397094431,
+            "precision": 0.6582278481012658,
+            "recall": 0.3270440251572327,
+            "f1_score": 0.4369747899159664,
+            "roc_auc": 0.8298209385873101
+        },
+        "training_time": 0.648075
+    },
+    {
+        "timestamp": "2025-12-14 00:50:47",
+        "model_name": "Gradient Boosting",
+        "parameters": {
+            "learning_rate": 0.1,
+            "max_depth": 5,
+            "n_estimators": 200
+        },
+        "metrics": {
+            "train_accuracy": 0.9912174439733494,
+            "test_accuracy": 0.9358353510895884,
+            "precision": 0.9206349206349206,
+            "recall": 0.7295597484276729,
+            "f1_score": 0.8140350877192982,
+            "roc_auc": 0.9549659132697803
+        },
+        "training_time": 3.433884
+    },
+    {
+        "timestamp": "2025-12-14 00:51:03",
+        "model_name": "XGBoost",
+        "parameters": {
+            "learning_rate": 0.1,
+            "max_depth": 5,
+            "n_estimators": 200
+        },
+        "metrics": {
+            "train_accuracy": 0.9800121138703816,
+            "test_accuracy": 0.9176755447941889,
+            "precision": 0.9099099099099099,
+            "recall": 0.6352201257861635,
+            "f1_score": 0.7481481481481481,
+            "roc_auc": 0.9439902690164352
+        },
+        "training_time": 0.253888
+    },
+    {
+        "timestamp": "2025-12-14 00:51:15",
+        "model_name": "Bagging",
+        "parameters": {
+            "max_samples": 1.0,
+            "n_estimators": 100
+        },
+        "metrics": {
+            "train_accuracy": 1.0,
+            "test_accuracy": 0.9334140435835351,
+            "precision": 0.9333333333333333,
+            "recall": 0.7044025157232704,
+            "f1_score": 0.8028673835125448,
+            "roc_auc": 0.9823013021790992
+        },
+        "training_time": 1.63008
+    }
+]
